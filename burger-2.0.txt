@@ -1,1835 +1,540 @@
-Windows PowerShell 5.1
-Copyright (C) Microsoft Corporation. All rights reserved.
-
-PS C:\Users\seand> $dir = "C:\Users\seand\Apps\Mario Kart World"
+PS C:\Users\seand> Get-ChildItem "$root\Banc" -File |
+>>     Where-Object Name -Match 'Course|Circuit|Track|World|GrandPrix' |
+>>     Select-Object -ExpandProperty Name
+BalloonBattle_FirstCircuit_A_00.bcett.byml.zs
+BombBattle_FirstCircuit_A_00.bcett.byml.zs
+CoinBattle_FirstCircuit_A_00.bcett.byml.zs
+InterStageEx1_BigTreeToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx1_CaveToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx1_ChocoMountainToFirstCircuit_A_00.bcett.byml.zs
+InterStageEx1_CinemaToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx1_CoasterToFirstCircuit_A_00.bcett.byml.zs
+InterStageEx1_DesertHillsToFirstCircuit_A_00.bcett.byml.zs
+InterStageEx1_DinoBonesToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx1_FirstCircuitToChocoMountain_A_00.bcett.byml.zs
+InterStageEx1_FirstCircuitToCoaster_A_00.bcett.byml.zs
+InterStageEx1_FirstCircuitToDesertHills_A_00.bcett.byml.zs
+InterStageEx1_FirstCircuitToShyGuyBazaar_A_00.bcett.byml.zs
+InterStageEx1_FirstCircuitToWarioStadium_A_00.bcett.byml.zs
+InterStageEx1_FirstCircuitToWestCity_B_00.bcett.byml.zs
+InterStageEx1_MooMooFarmToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx1_SFCMarioCircuitToBigTree_A_00.bcett.byml.zs
+InterStageEx1_SFCMarioCircuitToCave_A_00.bcett.byml.zs
+InterStageEx1_SFCMarioCircuitToCinema_A_00.bcett.byml.zs
+InterStageEx1_SFCMarioCircuitToDinoBones_A_00.bcett.byml.zs
+InterStageEx1_SFCMarioCircuitToMooMooFarm_A_00.bcett.byml.zs
+InterStageEx1_SFCMarioCircuitToToadFactory_A_00.bcett.byml.zs
+InterStageEx1_ShyGuyBazaarToFirstCircuit_A_00.bcett.byml.zs
+InterStageEx1_ToadFactoryToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx1_WarioStadiumToFirstCircuit_A_00.bcett.byml.zs
+InterStageEx1_WestCityToFirstCircuit_A_01.bcett.byml.zs
+InterStageEx2_DonkeyKongToFirstCircuit_A_00.bcett.byml.zs
+InterStageEx2_FirstCircuitToToadFactory_A_00.bcett.byml.zs
+InterStageEx2_LavaToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx2_SFCMarioCircuitToCentral_A_00.bcett.byml.zs
+InterStageEx2_SFCMarioCircuitToLava_A_00.bcett.byml.zs
+InterStageEx2_SFCMarioCircuitToSnowMountain_A_00.bcett.byml.zs
+InterStageEx2_SnowMountainToSFCMarioCircuit_A_00.bcett.byml.zs
+InterStageEx2_ToadFactoryToFirstCircuit_A_00.bcett.byml.zs
+LongRally_FirstCircuitToCinema_A_00.bcett.byml.zs
+Parade_EdFirstCircuit_00[Game03].bcett.byml.zs
+Race_FirstCircuit_A_00[Game03].bcett.byml.zs
+Race_FirstCircuit_D_00[Game03].bcett.byml.zs
+Race_FirstCircuit_K_00[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_A_00[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_A_01[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_B_00[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_B_01[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_C_00[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_C_01[Game03].bcett.byml.zs
+Race_SFCMarioCircuit_G_00[Game03].bcett.byml.zs
 PS C:\Users\seand>
-PS C:\Users\seand> Get-ChildItem $dir -Force |
->>     Select-Object Mode, Name, Length
+PS C:\Users\seand> Write-Host "`n=== TERRAIN AREAS ==="
 
-Mode   Name                                  Length
-----   ----                                  ------
-d----- exefs
-d----- licenses
-d----- logs
-d----- profile
-d----- romfs
-d----- setup
-d----- setup-work
------- amd_fidelityfx_framegeneration_vk.dll 36806928
------- amd_fidelityfx_loader_vk.dll          39184
------- amd_fidelityfx_upscaler_vk.dll        36135696
------- libopus-0.dll                         491630
------- libusb-1.0.dll                        244884
------- libxell.dll                           415368
------- libxess.dll                           77795704
------- libxess_fg.dll                        22957432
------- mkw.exe                               38317568
--a---- mkw.ini                               15
------- mkwgame.id                            16
------- NvLowLatencyVk.dll                    57840
------- nvngx_dlss.dll                        58956912
------- nvngx_dlssg.dll                       7506544
------- SDL3.dll                              4104704
--a---- setup-state.json                      291
------- sl.common.dll                         843904
------- sl.dlss.dll                           422016
------- sl.dlss_g.dll                         637056
------- sl.interposer.dll                     652928
------- sl.pcl.dll                            360064
------- sl.reflex.dll                         388736
+=== TERRAIN AREAS ===
+PS C:\Users\seand> Get-ChildItem "$root\TerrainArc" -Directory |
+>>     Select-Object -ExpandProperty Name
+Game03_Proc
+PS C:\Users\seand>
+PS C:\Users\seand> Write-Host "`n=== DRIVER MODELS ==="
 
+=== DRIVER MODELS ===
+PS C:\Users\seand> Get-ChildItem "$root\Model" -File |
+>>     Where-Object Name -Match '^Driver_' |
+>>     Select-Object -First 30 -ExpandProperty Name
+Driver_BabyDaisy.anim.bfres.zs
+Driver_BabyDaisy.Driver_BabyDaisy.bfres.zs
+Driver_BabyDaisy.Driver_BabyDaisy_Sub0.bfres.zs
+Driver_BabyDaisyCasual.anim.bfres.zs
+Driver_BabyDaisyCasual.Driver_BabyDaisyCasual.bfres.zs
+Driver_BabyDaisyCasual.Driver_BabyDaisyCasual_Sub0.bfres.zs
+Driver_BabyDaisyExplore.anim.bfres.zs
+Driver_BabyDaisyExplore.Driver_BabyDaisyExplore.bfres.zs
+Driver_BabyDaisyExplore.Driver_BabyDaisyExplore_Sub0.bfres.zs
+Driver_BabyDaisyMarine.anim.bfres.zs
+Driver_BabyDaisyMarine.Driver_BabyDaisyMarine.bfres.zs
+Driver_BabyDaisyMarine.Driver_BabyDaisyMarine_Sub0.bfres.zs
+Driver_BabyDaisyRacing.anim.bfres.zs
+Driver_BabyDaisyRacing.Driver_BabyDaisyRacing.bfres.zs
+Driver_BabyDaisyRacing.Driver_BabyDaisyRacing_Sub0.bfres.zs
+Driver_BabyLuigi.anim.bfres.zs
+Driver_BabyLuigi.Driver_BabyLuigi.bfres.zs
+Driver_BabyLuigi.Driver_BabyLuigi_Sub0.bfres.zs
+Driver_BabyLuigiFactory.anim.bfres.zs
+Driver_BabyLuigiFactory.Driver_BabyLuigiFactory.bfres.zs
+Driver_BabyLuigiFactory.Driver_BabyLuigiFactory_Sub0.bfres.zs
+Driver_BabyLuigiRacing.anim.bfres.zs
+Driver_BabyLuigiRacing.Driver_BabyLuigiRacing.bfres.zs
+Driver_BabyLuigiRacing.Driver_BabyLuigiRacing_Sub0.bfres.zs
+Driver_BabyMario.anim.bfres.zs
+Driver_BabyMario.Driver_BabyMario.bfres.zs
+Driver_BabyMario.Driver_BabyMario_Sub0.bfres.zs
+Driver_BabyMarioFactory.anim.bfres.zs
+Driver_BabyMarioFactory.Driver_BabyMarioFactory.bfres.zs
+Driver_BabyMarioFactory.Driver_BabyMarioFactory_Sub0.bfres.zs
+PS C:\Users\seand>
+PS C:\Users\seand> Write-Host "`n=== VEHICLE MODELS ==="
 
-PS C:\Users\seand> Get-ChildItem $dir -Directory -Recurse |
->>     Select-Object -ExpandProperty FullName
-C:\Users\seand\Apps\Mario Kart World\exefs
-C:\Users\seand\Apps\Mario Kart World\licenses
-C:\Users\seand\Apps\Mario Kart World\logs
-C:\Users\seand\Apps\Mario Kart World\profile
-C:\Users\seand\Apps\Mario Kart World\romfs
-C:\Users\seand\Apps\Mario Kart World\setup
-C:\Users\seand\Apps\Mario Kart World\setup-work
-C:\Users\seand\Apps\Mario Kart World\romfs\AI
-C:\Users\seand\Apps\Mario Kart World\romfs\AnimationEvent
-C:\Users\seand\Apps\Mario Kart World\romfs\AS
-C:\Users\seand\Apps\Mario Kart World\romfs\Bake
-C:\Users\seand\Apps\Mario Kart World\romfs\Banc
-C:\Users\seand\Apps\Mario Kart World\romfs\Byml
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull
-C:\Users\seand\Apps\Mario Kart World\romfs\Effect
-C:\Users\seand\Apps\Mario Kart World\romfs\ELink2
-C:\Users\seand\Apps\Mario Kart World\romfs\Env
-C:\Users\seand\Apps\Mario Kart World\romfs\Foliage
-C:\Users\seand\Apps\Mario Kart World\romfs\Font
-C:\Users\seand\Apps\Mario Kart World\romfs\GameData
-C:\Users\seand\Apps\Mario Kart World\romfs\Grass
-C:\Users\seand\Apps\Mario Kart World\romfs\Layout
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib
-C:\Users\seand\Apps\Mario Kart World\romfs\Logic
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals
-C:\Users\seand\Apps\Mario Kart World\romfs\Model
-C:\Users\seand\Apps\Mario Kart World\romfs\Movie
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive
-C:\Users\seand\Apps\Mario Kart World\romfs\RSDB
-C:\Users\seand\Apps\Mario Kart World\romfs\Rumble
-C:\Users\seand\Apps\Mario Kart World\romfs\Shader
-C:\Users\seand\Apps\Mario Kart World\romfs\SLink2
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound
-C:\Users\seand\Apps\Mario Kart World\romfs\StaffGhost
-C:\Users\seand\Apps\Mario Kart World\romfs\System
-C:\Users\seand\Apps\Mario Kart World\romfs\TerrainArc
-C:\Users\seand\Apps\Mario Kart World\romfs\Tex
-C:\Users\seand\Apps\Mario Kart World\romfs\UI
-C:\Users\seand\Apps\Mario Kart World\romfs\AI\FileEntry
-C:\Users\seand\Apps\Mario Kart World\romfs\AI\NodeDefinition
-C:\Users\seand\Apps\Mario Kart World\romfs\AnimationEvent\AsNode
-C:\Users\seand\Apps\Mario Kart World\romfs\Bake\Scene
-C:\Users\seand\Apps\Mario Kart World\romfs\Banc\PathAdditionalData
-C:\Users\seand\Apps\Mario Kart World\romfs\Banc\PathByml
-C:\Users\seand\Apps\Mario Kart World\romfs\Banc\World_Game03
-C:\Users\seand\Apps\Mario Kart World\romfs\Banc\World_Game03-Free
-C:\Users\seand\Apps\Mario Kart World\romfs\Byml\ModelDistanceMap
-C:\Users\seand\Apps\Mario Kart World\romfs\Byml\Star
-C:\Users\seand\Apps\Mario Kart World\romfs\Byml\TerrainVisible
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\Gridify
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\RuntimeId
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\TerrainId
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\WaterTerrainId
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\TerrainId\Div128
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\TerrainId\Div16
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\TerrainId\Div256
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\TerrainId\Div32
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\TerrainId\Div64
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\WaterTerrainId\Div128
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\WaterTerrainId\Div16
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\WaterTerrainId\Div256
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\WaterTerrainId\Div32
-C:\Users\seand\Apps\Mario Kart World\romfs\Cull\WaterTerrainId\Div64
-C:\Users\seand\Apps\Mario Kart World\romfs\Foliage\Game03
-C:\Users\seand\Apps\Mario Kart World\romfs\Grass\Table
-C:\Users\seand\Apps\Mario Kart World\romfs\Grass\Vertex
-C:\Users\seand\Apps\Mario Kart World\romfs\Grass\Table\Near
-C:\Users\seand\Apps\Mario Kart World\romfs\Grass\Vertex\Mt_Blade2D_Billboard
-C:\Users\seand\Apps\Mario Kart World\romfs\Grass\Vertex\Mt_GrassMid
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\agl
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\gsys
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\sead
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\Terrain
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\Visualizer
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\sead\nvn2_font
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\sead\primitive_renderer
-C:\Users\seand\Apps\Mario Kart World\romfs\Lib\Visualizer\ounce
-C:\Users\seand\Apps\Mario Kart World\romfs\Logic\NodeDefinition
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\CNzh
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUde
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUen
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUes
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUfr
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUit
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUnl
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUpl
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUpt
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\EUru
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\JPja
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\KRko
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\THth
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\TWzh
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\USen
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\USes
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\USfr
-C:\Users\seand\Apps\Mario Kart World\romfs\Mals\USpt
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\Config
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\Shape
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\Terrain
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\Shape\Dcc
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\Course
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\Mission
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\Stage_KoopaTroopaBeach
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\Stage_Lava
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\Stage_Rainbow
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\World_Game03
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\World_Game03_Foliage
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\World_Game03_Free
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\World_Game03_ModelWater
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\StaticCompoundBody\World_Game03_Water
-C:\Users\seand\Apps\Mario Kart World\romfs\Phive\Terrain\Game03_Proc
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Acoustic
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Attenuation
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Bgm
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Bus
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Group
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Resource
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\ResourceListPack
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Acoustic\Probe
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Acoustic\Probe\Game03
-C:\Users\seand\Apps\Mario Kart World\romfs\Sound\Resource\Stream
-C:\Users\seand\Apps\Mario Kart World\romfs\System\AddressTable
-C:\Users\seand\Apps\Mario Kart World\romfs\System\AddressTableGymlArchive
-C:\Users\seand\Apps\Mario Kart World\romfs\System\GymlArchive
-C:\Users\seand\Apps\Mario Kart World\romfs\System\HeapSize
-C:\Users\seand\Apps\Mario Kart World\romfs\System\Resource
-C:\Users\seand\Apps\Mario Kart World\romfs\TerrainArc\Game03_Proc
-C:\Users\seand\Apps\Mario Kart World\romfs\Tex\Cubemap
-C:\Users\seand\Apps\Mario Kart World\romfs\Tex\Resident
-C:\Users\seand\Apps\Mario Kart World\setup\lib
-C:\Users\seand\Apps\Mario Kart World\setup\python
-C:\Users\seand\Apps\Mario Kart World\setup\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig
-C:\Users\seand\Apps\Mario Kart World\setup\lib\crt
-C:\Users\seand\Apps\Mario Kart World\setup\python\DLLs
-C:\Users\seand\Apps\Mario Kart World\setup\python\include
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib
-C:\Users\seand\Apps\Mario Kart World\setup\python\libs
-C:\Users\seand\Apps\Mario Kart World\setup\python\Scripts
-C:\Users\seand\Apps\Mario Kart World\setup\python\tcl
-C:\Users\seand\Apps\Mario Kart World\setup\python\include\cpython
-C:\Users\seand\Apps\Mario Kart World\setup\python\include\internal
-C:\Users\seand\Apps\Mario Kart World\setup\python\include\internal\mimalloc
-C:\Users\seand\Apps\Mario Kart World\setup\python\include\internal\mimalloc\mimalloc
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\asyncio
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\collections
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\compression
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\concurrent
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\ctypes
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\curses
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\dbm
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\email
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\encodings
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\ensurepip
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\html
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\http
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\idlelib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\importlib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\json
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\logging
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\multiprocessing
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\pathlib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\pydoc_data
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\re
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\sqlite3
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\string
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\sysconfig
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\tkinter
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\tomllib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\turtledemo
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\unittest
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\urllib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\venv
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\wsgiref
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xmlrpc
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\zipfile
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\zoneinfo
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\_pyrepl
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\__phello__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\collections\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\compression\zstd
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\compression\_common
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\compression\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\compression\zstd\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\compression\_common\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\concurrent\futures
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\concurrent\interpreters
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\concurrent\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\concurrent\futures\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\ctypes\macholib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\ctypes\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\email\mime
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\email\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\encodings\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\ensurepip\_bundled
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\html\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\http\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\idlelib\Icons
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\importlib\metadata
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\importlib\resources
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\importlib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\importlib\metadata\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\importlib\resources\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\json\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\logging\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\multiprocessing\dummy
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\multiprocessing\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\pathlib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\re\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4-4.4.5.dist-info
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy.libs
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4\block
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4\frame
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4\block\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\lz4-4.4.5.dist-info\licenses
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\char
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\core
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\ctypeslib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\doc
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\fft
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\lib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\linalg
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\ma
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\matrixlib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\polynomial
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\rec
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\strings
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\testing
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_pyinstaller
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_typing
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_utils
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\src
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\_backends
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\abstract_interface
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\array_from_pyobj
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\assumed_shape
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\block_docstring
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\callback
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\cli
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\common
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\crackfortran
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\f2cmap
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\inplace
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\isocintrin
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\kind
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\mixed
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\modules
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\negative_bounds
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\parameter
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\quoted_character
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\regression
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\return_character
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\return_complex
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\return_integer
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\return_logical
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\return_real
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\routines
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\size
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\string
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\value_attrspec
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\modules\gh25337
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\f2py\tests\src\modules\gh26920
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\fft\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\lib\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\lib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\lib\tests\data
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\linalg\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\linalg\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\ma\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\ma\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\matrixlib\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\matrixlib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\polynomial\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\lib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\_examples
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\tests\data
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\_examples\cffi
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\_examples\cython
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\random\_examples\numba
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\testing\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\testing\_private
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing\tests\data
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing\tests\data\fail
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing\tests\data\misc
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing\tests\data\pass
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\typing\tests\data\reveal
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\include
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\lib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\include\numpy
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\include\numpy\random
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\lib\pkgconfig
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\tests\data
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\tests\examples
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\tests\examples\cython
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_core\tests\examples\limited_api
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_pyinstaller\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_typing\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy\_utils\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\fft
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\linalg
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\ma
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\fft\pocketfft
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\linalg\lapack_lite
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src\distributions
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src\mt19937
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src\pcg64
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src\philox
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src\sfc64
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\random\src\splitmix64
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\include
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\include\numpy
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\include\numpy\libdivide
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\common
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\highway
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\multiarray
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\npysort
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\umath
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\common\pythoncapi-compat
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\npysort\x86-simd-sort
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\numpy-2.5.4.dist-info\licenses\numpy\_core\src\umath\svml
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\build_env
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\cli
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\commands
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\distributions
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\index
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\locations
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\metadata
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\models
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\network
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\operations
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\req
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\resolution
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\utils
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\vcs
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\build_env\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\cli\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\commands\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\distributions\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\index\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\locations\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\metadata\importlib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\metadata\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\models\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\network\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\operations\build
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\operations\install
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\operations\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\operations\build\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\operations\install\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\req\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\resolution\legacy
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\resolution\resolvelib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\resolution\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\resolution\legacy\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\utils\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_internal\vcs\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\cachecontrol
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\certifi
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\distlib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\distro
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\idna
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\msgpack
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\packaging
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pkg_resources
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\platformdirs
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pyproject_hooks
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\requests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\resolvelib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\rich
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\tomli
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\tomli_w
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\truststore
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\cachecontrol\caches
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\cachecontrol\caches\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\certifi\tests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\certifi\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\certifi\tests\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\distlib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\distro\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\idna\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\msgpack\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\packaging\licenses
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\packaging\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\packaging\licenses\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pkg_resources\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\platformdirs\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\filters
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\formatters
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\lexers
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\styles
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\filters\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\formatters\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\lexers\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pygments\styles\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pyproject_hooks\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\requests\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\resolvelib\resolvers
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\resolvelib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\rich\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\tomli\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\tomli_w\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\truststore\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\contrib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\http2
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\util
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\contrib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\contrib\emscripten\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\http2\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\cachecontrol
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\certifi
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\distlib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\distro
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\idna
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\msgpack
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\packaging
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\pkg_resources
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\platformdirs
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\pygments
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\pyproject_hooks
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\requests
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\resolvelib
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\rich
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\tomli
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\tomli_w
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\truststore
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\site-packages\pip-26.2.2.dist-info\licenses\src\pip\_vendor\urllib3
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\string\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\sysconfig\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\tomllib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\urllib\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\venv\scripts
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\venv\scripts\common
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\venv\scripts\nt
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\venv\scripts\posix
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml\dom
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml\etree
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml\parsers
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml\sax
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xml\parsers\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\xmlrpc\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\zipfile\_path
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\zipfile\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\zipfile\_path\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\python\Lib\__phello__\ham
-C:\Users\seand\Apps\Mario Kart World\setup\python\tcl\dde1.4
-C:\Users\seand\Apps\Mario Kart World\setup\python\tcl\registry1.3
-C:\Users\seand\Apps\Mario Kart World\setup\python\tcl\tk9.0
-C:\Users\seand\Apps\Mario Kart World\setup\python\tcl\tk9.0\demos
-C:\Users\seand\Apps\Mario Kart World\setup\python\tcl\tk9.0\demos\images
-C:\Users\seand\Apps\Mario Kart World\setup\src\i18n
-C:\Users\seand\Apps\Mario Kart World\setup\src\recomp
-C:\Users\seand\Apps\Mario Kart World\setup\src\runtime
-C:\Users\seand\Apps\Mario Kart World\setup\src\sm86
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools
-C:\Users\seand\Apps\Mario Kart World\setup\src\i18n\game
-C:\Users\seand\Apps\Mario Kart World\setup\src\i18n\game\1.8.0
-C:\Users\seand\Apps\Mario Kart World\setup\src\recomp\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\src\runtime\core
-C:\Users\seand\Apps\Mario Kart World\setup\src\runtime\cpu
-C:\Users\seand\Apps\Mario Kart World\setup\src\runtime\core\boot
-C:\Users\seand\Apps\Mario Kart World\setup\src\sm86\decode
-C:\Users\seand\Apps\Mario Kart World\setup\src\sm86\spec
-C:\Users\seand\Apps\Mario Kart World\setup\src\sm86\translate
-C:\Users\seand\Apps\Mario Kart World\setup\src\sm86\translate\glsl
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\build
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\github
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\i18n
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\mod
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\prepare
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\romfs
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\shaders
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\build\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\i18n\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\src\tools\prepare\__pycache__
-C:\Users\seand\Apps\Mario Kart World\setup\zig\doc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\build-web
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\c
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler_rt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\docs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\init
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxxabi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libtsan
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libunwind
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\lldb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\c\stdlib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\c\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\Maker
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\reduce
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\resinator
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\translate-c
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\assembly_backend
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\backend
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Attribute
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Builtins
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\char_info
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Driver
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Parser
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\pragmas
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Preprocessor
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Tokenizer
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\aro\Tree
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\backend\Ir
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\backend\Object
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\aro\backend\Ir\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\Maker\Fetch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\Maker\Package
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\Maker\Step
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\compiler\Maker\Watch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\docs\wasm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\docs\wasm\markdown
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\include\llvm_libc_wrappers
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\include\openmp_wrappers
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\include\ppc_wrappers
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\init\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\darwin
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\libc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\amd64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\csu\riscv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\freebsd\lib\libc\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\csu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\debug
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\io
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\misc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\posix
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\signal
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\stdlib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\string
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\time
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\include\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\include\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\include\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\include\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\io\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\io\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\misc\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\posix\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\posix\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\signal\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\signal\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\string\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\arc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\csky
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\generic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\loongarch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\nptl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\pthread
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\riscv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\s390
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\sparc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\wordsize-32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\aarch64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\aarch64\nptl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\aarch64\nptl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\arc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\arm\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\csky\abiv2
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\csky\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\loongarch\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\loongarch\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\m68k\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\m68k\m680x0
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\m68k\nptl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\m68k\nptl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\mips\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\mips\nptl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\mips\nptl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\nptl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\powerpc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\powerpc\powerpc32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\powerpc\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\riscv\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\riscv\nptl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\riscv\nptl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\s390\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\sparc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\sparc\sparc32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\sparc\sparc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\arc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\csky
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\loongarch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\riscv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\s390
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\sparc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\m68k\m680x0
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\powerpc\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\s390\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\sparc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\sparc\sparc32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\sparc\sparc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\x86\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\unix\sysv\linux\x86_64\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\x86\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\x86\nptl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\x86\nptl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\sysdeps\x86_64\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\time\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\glibc\time\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-freebsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-freebsd-eabihf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-netbsd-eabi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-openbsd-eabi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\csky-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\csky-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\hexagon-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\hexagon-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch64-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-netbsd-eabi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-linux-muslabin32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64el-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-netbsd-eabi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-openbsd-eabihf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-freebsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv32-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv32-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-freebsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc64-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc64-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\wasm-wasi-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-freebsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-freebsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-linux-musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-linux-muslx32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-netbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-openbsd-none
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\xtensa-linux-any
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-freebsd-none\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-freebsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-gnu\finclude
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-netbsd-none\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-openbsd-none\arm64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\aarch64-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\architecture
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\bsm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\CommonCrypto
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\device
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\dispatch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\hfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\libkern
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach-o
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach_debug
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\malloc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\netinet6
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\objc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\os
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\pthread
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\secure
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\simd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\uuid
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\xlocale
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\xpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\_types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\libkern\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\libkern\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach-o\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach-o\arm64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\mach-o\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\sys\_pthread
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-darwin-any\sys\_types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\asm-generic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\cxl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\drm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\fwctl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\misc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\mtd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\rdma
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\regulator
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\scsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\sound
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\video
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\xen
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\android
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\byteorder
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\can
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\cifs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\counter
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\dvb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\genwqe
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\hdlc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\hsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\iio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\io_uring
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\media
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\misc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\mmc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\netfilter
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\netfilter_arp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\netfilter_bridge
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\netfilter_ipv4
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\netfilter_ipv6
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\nfsd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\raid
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\sched
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\spi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\sunrpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\surface_aggregator
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\tc_act
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\tc_ematch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\usb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\media\amlogic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\media\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\media\raspberrypi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\linux\netfilter\ipset
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\misc\uacce
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\rdma\hfi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\scsi\fc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\sound\intel
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\sound\sof
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-linux-any\sound\intel\avs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\ddk
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\gdiplus
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\GL
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\KHR
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\psdk_inc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\sec_api
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\wrl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\sec_api\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\any-windows-any\wrl\wrappers
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arc-linux-gnu\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-freebsd-eabihf\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-netbsd-eabi\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-openbsd-eabi\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-openbsd-eabi\armv7
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\arm-openbsd-eabi\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\csky-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\csky-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\csky-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\csky-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\bsm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\cam
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\crypto
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\isofs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\net80211
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netgraph
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netinet6
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netipsec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netlink
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netpfil
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netsmb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\nfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\nfsclient
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\nfsserver
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\protocols
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\rpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\rpcsvc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\ssp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\ufs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\vm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\xlocale
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\cam\ata
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\cam\mmc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\cam\nvme
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\cam\scsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\acpica
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\agp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\ciss
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\evdev
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\filemon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\firewire
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\hid
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\hwpmc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\hyperv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\ic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\iicbus
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\io
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\mfi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\mlx5
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\mmc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\mpt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\nvme
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\nvmf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\ofw
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\pbio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\pci
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\ppbus
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\pwm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\smbus
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\speaker
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\tcp_log
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\usb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\veriexec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\vkbd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\wg
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\dev\mpt\mpilib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\cuse
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\devfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\fdescfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\msdosfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\nfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\nullfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\procfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\smbfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\udf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\fs\unionfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\cache
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\concat
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\eli
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\gate
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\journal
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\label
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\mirror
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\mountver
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\multipath
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\nop
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\raid
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\raid3
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\shsec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\stripe
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\union
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\geom\virstor
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\isofs\cd9660
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\machine\pc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\net\altq
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\net\route
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netgraph\bluetooth
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netgraph\netflow
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netgraph\bluetooth\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netinet\cc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netinet\netdump
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netinet\tcp_stacks
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netlink\route
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\netpfil\pf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\audit
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_biba
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_bsdextended
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_grantbylabel
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_lomac
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_mls
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_partition
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\security\mac_veriexec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\sys\disk
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\ufs\ffs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-freebsd\ufs\ufs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\finclude
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netash
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netatalk
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netax25
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\neteconet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netipx
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netiucv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netpacket
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netrom
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\netrose
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\nfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\protocols
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\rpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\scsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\bits\platform
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-glibc\sys\platform
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\netpacket
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\scsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-musl\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\acorn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\adosfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\altq
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\cats
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\crypto
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\epoc32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\evbarm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\evbmips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\filecorefs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\hpcarm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\isofs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\iyonix
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\msdosfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\net80211
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netatalk
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netbt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netcan
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netinet6
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netipsec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netmpls
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\netwinder
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\nfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ntfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ppath
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\prop
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\protocols
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\riscv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\rpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\rpcsvc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\rump
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\shark
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\sparc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\sparc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ssp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ufs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\uvm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\xen
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\zaurus
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\arm\arm32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\arm\footbridge
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\apm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\ata
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\bluetooth
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\dec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\dm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\dmover
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\dtv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\hdaudio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\hdmicec
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\hid
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\hpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\i2c
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\i2o
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\ic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\ir
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\isa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\iscsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\ofw
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\pci
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\pckbc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\pcmcia
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\pud
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\putter
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\raidframe
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\sbus
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\scsipi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\spi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\sun
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\tc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\usb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\vme
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\dev\wscons
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\autofs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\efs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\hfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\nilfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\ptyfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\puffs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\sysvbfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\tmpfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\udf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\fs\v7fs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\isofs\cd9660
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\machine\arm32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\machine\footbridge
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\fdesc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\fifofs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\genfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\kernfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\nullfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\overlay
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\procfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\specfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\umapfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\miscfs\union
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\net\agr
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ufs\ext2fs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ufs\ffs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ufs\lfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ufs\mfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-netbsd\ufs\ufs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ddb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\isofs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\miscfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\msdosfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\net80211
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\netinet6
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\netmpls
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\nfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ntfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\protocols
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\rpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\scsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ufs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\uvm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\isofs\cd9660
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\isofs\udf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\miscfs\fifofs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\miscfs\fuse
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ufs\ext2fs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ufs\ffs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ufs\mfs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\generic-openbsd\ufs\ufs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\hexagon-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\hexagon-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\hexagon-linux-musl\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\loongarch64-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-netbsd-none\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-netbsd-none\mac68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\m68k-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-gnu\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips-netbsd-eabi\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-linux-muslabin32\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64-openbsd-none\octeon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64el-openbsd-none\loongson
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\mips64el-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-gnu\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-gnu\sys\platform
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-netbsd-eabi\evbppc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-netbsd-eabi\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-netbsd-eabi\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-netbsd-eabi\powerpc\ibm4xx
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-netbsd-eabi\powerpc\oea
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-openbsd-eabihf\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-openbsd-eabihf\macppc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc-openbsd-eabihf\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-freebsd-none\dev
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-freebsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-freebsd-none\dev\powermac_nvram
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\powerpc64-openbsd-none\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-any\asm\vendor
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv32-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv32-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-freebsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\riscv64-openbsd-none\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\s390x-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-linux-gnu\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc-netbsd-none\sparc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc64-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc64-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\sparc64-openbsd-none\sparc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\wasm-wasi-musl\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\wasm-wasi-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\wasm-wasi-musl\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\wasm-wasi-musl\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\wasm-wasi-musl\wasi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-freebsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-freebsd-none\machine\pc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-gnu\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-gnu\finclude
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-gnu\gnu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-gnu\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-gnu\bits\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-openbsd-none\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-freebsd-none\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-freebsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-freebsd-none\machine\pc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-linux-musl\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-linux-muslx32\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-netbsd-none\amd64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-netbsd-none\dev
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-netbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-netbsd-none\dev\nvmm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-netbsd-none\dev\nvmm\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-openbsd-none\amd64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\x86_64-openbsd-none\machine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\include\xtensa-linux-any\asm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\cfguard
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\complex
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\crt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\ctype
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\def-include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\gdtoa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\intrincs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\lib-common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\lib32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\lib64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\libarm32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\libsrc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\math
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\misc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\stdio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\string
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\winpthreads
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\libsrc\ws2tcpip
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\libsrc\wspiapi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\math\arm-common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\mingw\math\x86
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\compat
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\crt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\ldso
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\generic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\hexagon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\loongarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\aarch64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\arm\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\generic\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\hexagon\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\i386\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\loongarch64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\m68k\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\mips\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\mips64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\mipsn32\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\powerpc\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\powerpc64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\riscv32\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\riscv64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\s390x\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\x32\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\arch\x86_64\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\compat\time32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include\netpacket
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include\scsi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\include\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\aio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\complex
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\conf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\crypt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ctype
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\dirent
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\env
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\errno
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\exit
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fcntl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\internal
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ipc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\legacy
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\linux
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\locale
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\misc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\mman
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\mq
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\multibyte
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\network
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\passwd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\prng
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\regex
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\sched
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\search
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\select
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\stat
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\stdio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\stdlib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\string
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\temp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\termios
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\time
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\unistd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\exit\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\hexagon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\loongarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\fenv\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\include\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\include\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\internal\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\loongarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\ldso\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\linux\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\math\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\process\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\hexagon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\loongarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\setjmp\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\hexagon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\loongarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\signal\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\hexagon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\loongarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\riscv32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\s390x
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\thread\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\unistd\mipsn32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\musl\src\unistd\x32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\earm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\m68k
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\mips
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\riscv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\sparc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\sparc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\netbsd\lib\csu\arch\x86_64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\aarch64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\amd64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\arm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\i386
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\mips64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\powerpc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\powerpc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\riscv64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\openbsd\lib\csu\sparc64
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\fts
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\thread-stub
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\fts\musl-fts
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\clocks
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\crt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\getpid
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\mman
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\signal
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\sources
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\include\_
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\dirent
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\errno
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\fcntl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\poll
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sched
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\stdio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\stdlib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\time
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\unistd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys\ioctl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys\select
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys\socket
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys\stat
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys\time
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\cloudlibc\src\libc\sys\uio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers\private
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers\private\common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers\private\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers\private\wasi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers\private\_
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\headers\private\_\struct
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-bottom-half\sources\math
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\headers
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\sources
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\headers\private
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\headers\private\wasi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\arch
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\arch\wasm32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\arch\wasm32\bits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\include\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\include\netinet
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\include\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\include\wasi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\conf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\dirent
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\env
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\errno
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\exit
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\fcntl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\internal
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\locale
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\math
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\misc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\prng
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\regex
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\setjmp
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\stat
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\stdio
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\stdlib
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\thread
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\time
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\include\arpa
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\include\sys
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libc\wasi\libc-top-half\musl\src\setjmp\wasm32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\experimental
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\ext
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__algorithm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__atomic
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__bit
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__charconv
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__chrono
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__compare
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__concepts
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__condition_variable
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__configuration
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__coroutine
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__cstddef
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__debug_utils
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__exception
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__expected
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__filesystem
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__flat_map
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__flat_set
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__format
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__functional
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__fwd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__ios
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__iterator
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__locale_dir
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__math
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__mdspan
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__memory
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__memory_resource
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__mutex
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__new
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__numeric
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__ostream
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__pstl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__random
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__ranges
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__stop_token
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__string
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__support
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__system_error
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__thread
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__tuple
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__type_traits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__utility
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__variant
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__vector
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\experimental\__simd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__atomic\support
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__locale_dir\locale_base_api
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__locale_dir\support
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__locale_dir\support\no_locale
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__pstl\backends
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__pstl\cpu_algos
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__support\xlocale
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\include\__thread\support
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\hdr
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\shared
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\hdr\types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\include\llvm-libc-macros
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\include\llvm-libc-types
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support\CPP
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support\FPUtil
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support\macros
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support\CPP\type_traits
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support\CPP\utility
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\libc\src\__support\macros\properties
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\experimental
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\filesystem
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\pstl
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\ryu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\support
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\experimental\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\experimental\include\tzdb
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\include\ryu
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\support\runtime
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxx\src\support\win32
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxxabi\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxxabi\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libcxxabi\src\demangle
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libtsan\builtins
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libtsan\interception
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libtsan\sanitizer_common
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libtsan\ubsan
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libunwind\include
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libunwind\src
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\libunwind\include\mach-o
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Build
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\c
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\compress
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\debug
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\dwarf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\fmt
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\fs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\hash
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\heap
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\http
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Io
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\json
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\lang
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\math
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\mem
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\meta
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\posix
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\process
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Random
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\sort
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\tar
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Target
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\testing
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\time
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\unicode
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\valgrind
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zig
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zon
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Build\Cache
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Build\Step
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\c\darwin
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\compress\flate
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\compress\lzma
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\compress\xz
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\compress\zstd
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\25519
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\aes
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\Certificate
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\codecs
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\pcurves
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\tls
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\Certificate\Bundle
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\codecs\asn1
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\codecs\asn1\der
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\codecs\asn1\der\testdata
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\pcurves\p256
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\pcurves\p384
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\pcurves\secp256k1
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\crypto\pcurves\tests
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\debug\Dwarf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\debug\SelfInfo
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\debug\Dwarf\Unwind
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\fmt\parse_float
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\hash\crc
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Io\File
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Io\net
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Io\Reader
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\Io\Threaded
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\math\big
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\math\complex
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\linux
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\plan9
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\uefi
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\windows
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\linux\bpf
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\linux\IoUring
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\uefi\protocol
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\os\uefi\tables
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zig\Ast
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zig\c_translation
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zig\llvm
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zig\system
-C:\Users\seand\Apps\Mario Kart World\setup\zig\lib\std\zig\system\darwin
-C:\Users\seand\Apps\Mario Kart World\setup-work\generated
-C:\Users\seand\Apps\Mario Kart World\setup-work\obj
-C:\Users\seand\Apps\Mario Kart World\setup-work\generated\main
-C:\Users\seand\Apps\Mario Kart World\setup-work\generated\sdk
-C:\Users\seand\Apps\Mario Kart World\setup-work\generated\subsdk0
-C:\Users\seand\Apps\Mario Kart World\setup-work\generated\subsdk1
+=== VEHICLE MODELS ===
+PS C:\Users\seand> Get-ChildItem "$root\Model" -File |
+>>     Where-Object Name -Match '^Vehicle_' |
+>>     Select-Object -First 30 -ExpandProperty Name
+Vehicle_Alt.anim.bfres.zs
+Vehicle_Alt.Vehicle_Alt.bfres.zs
+Vehicle_Alt.Vehicle_Alt_Sub0.bfres.zs
+Vehicle_Amb.anim.bfres.zs
+Vehicle_Amb.Vehicle_Amb.bfres.zs
+Vehicle_Amb.Vehicle_Amb_Sub0.bfres.zs
+Vehicle_Bds.anim.bfres.zs
+Vehicle_Bds.Vehicle_Bds.bfres.zs
+Vehicle_Bds.Vehicle_Bds_Sub0.bfres.zs
+Vehicle_Bil.anim.bfres.zs
+Vehicle_Bil.Vehicle_Bil.bfres.zs
+Vehicle_Bil.Vehicle_Bil_Sub0.bfres.zs
+Vehicle_Blk.anim.bfres.zs
+Vehicle_Blk.Vehicle_Blk.bfres.zs
+Vehicle_Blk.Vehicle_Blk_Sub0.bfres.zs
+Vehicle_Bsn.anim.bfres.zs
+Vehicle_Bsn.Vehicle_Bsn.bfres.zs
+Vehicle_Bsn.Vehicle_Bsn_Sub0.bfres.zs
+Vehicle_Bul.anim.bfres.zs
+Vehicle_Bul.Vehicle_Bul.bfres.zs
+Vehicle_Bul.Vehicle_Bul_Sub0.bfres.zs
+Vehicle_Cpt.anim.bfres.zs
+Vehicle_Cpt.Vehicle_Cpt.bfres.zs
+Vehicle_Cpt.Vehicle_Cpt_Sub0.bfres.zs
+Vehicle_Crp.anim.bfres.zs
+Vehicle_Crp.Vehicle_Crp.bfres.zs
+Vehicle_Crp.Vehicle_Crp_Sub0.bfres.zs
+Vehicle_Dkn.anim.bfres.zs
+Vehicle_Dkn.Vehicle_Dkn.bfres.zs
+Vehicle_Dkn.Vehicle_Dkn_Sub0.bfres.zs
+PS C:\Users\seand>
+PS C:\Users\seand> Write-Host "`n=== IMPORTANT UI ==="
+
+=== IMPORTANT UI ===
+PS C:\Users\seand> Get-ChildItem "$root\Layout" -File |
+>>     Where-Object Name -Match 'Title|Menu|CourseSelect|DriverSelect|KartSelect|Race|Result|HUD' |
+>>     Select-Object -ExpandProperty Name
+AfterRaceMenu_00.Nin_Ounce_NVN2.blarc.zs
+BattleCourseSelect_01.Nin_Ounce_NVN2.blarc.zs
+C_CourseL_Race_AirshipFortress_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_ChocoMountain_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_ChocoMountain_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_Cinema_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_Cinema_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_Cinema_D_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_DesertHills_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_DKPass_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_FirstCircuit_D_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_IceBuildings_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_KoopaTroopaBeach_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_KoopaTroopaBeach_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_LagoonCity_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_SFCMarioCircuit_A_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_SFCMarioCircuit_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_SFCMarioCircuit_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_ShyGuyBazaar_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseL_Race_WarioStadium_G_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_AirshipFortress_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_ChocoMountain_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_ChocoMountain_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_Cinema_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_Cinema_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_Cinema_D_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_DesertHills_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_DKPass_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_FirstCircuit_D_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_IceBuildings_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_KoopaTroopaBeach_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_KoopaTroopaBeach_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_LagoonCity_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_SFCMarioCircuit_A_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_SFCMarioCircuit_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_SFCMarioCircuit_C_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_ShyGuyBazaar_B_00.Nin_Ounce_NVN2.bntx.zs
+C_CourseS_Race_WarioStadium_G_00.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Central_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Central_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Central_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Central_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Desert_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Desert_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Desert_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Desert_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_FirstCircuit_A_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_FirstCircuit_A_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_FirstCircuit_A_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_FirstCircuit_A_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Ice_01_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Ice_01_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Ice_01_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Ice_01_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Jungle_02_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Jungle_02_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Jungle_02_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Jungle_02_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_LagoonCity_A_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_LagoonCity_A_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_LagoonCity_A_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_LagoonCity_A_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_MooMooFarm_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_MooMooFarm_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_MooMooFarm_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_MooMooFarm_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Volcano_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Volcano_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Volcano_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultBattle_Volcano_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_AirshipFortress_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_AirshipFortress_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_AirshipFortress_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_AirshipFortress_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_BigTree_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_BigTree_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_BigTree_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_BigTree_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cave_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cave_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cave_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cave_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Central_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Central_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Central_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Central_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ChocoMountain_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ChocoMountain_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ChocoMountain_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ChocoMountain_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cinema_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cinema_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cinema_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Cinema_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Coaster_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Coaster_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Coaster_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Coaster_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DesertHills_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DesertHills_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DesertHills_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DesertHills_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoBones_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoBones_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoBones_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoBones_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoDinoJungle_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoDinoJungle_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoDinoJungle_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DinoDinoJungle_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKJungleParkway_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKJungleParkway_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKJungleParkway_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKJungleParkway_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKPass_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKPass_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKPass_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DKPass_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DonkeyKong_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DonkeyKong_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DonkeyKong_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_DonkeyKong_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_FirstCircuit_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_FirstCircuit_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_FirstCircuit_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_FirstCircuit_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_IceBuildings_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_IceBuildings_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_IceBuildings_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_IceBuildings_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_KoopaTroopaBeach_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_KoopaTroopaBeach_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_KoopaTroopaBeach_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_KoopaTroopaBeach_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_LagoonCity_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_LagoonCity_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_LagoonCity_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_LagoonCity_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Lava_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Lava_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Lava_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Lava_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_MooMooFarm_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_MooMooFarm_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_MooMooFarm_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_MooMooFarm_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_PeachBeach_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_PeachBeach_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_PeachBeach_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_PeachBeach_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_RaftingRiver_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_RaftingRiver_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_RaftingRiver_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_RaftingRiver_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Rainbow_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Rainbow_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Rainbow_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_Rainbow_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SFCMarioCircuit_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SFCMarioCircuit_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SFCMarioCircuit_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SFCMarioCircuit_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ShyGuyBazaar_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ShyGuyBazaar_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ShyGuyBazaar_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ShyGuyBazaar_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SnowMountain_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SnowMountain_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SnowMountain_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_SnowMountain_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_StormClouds_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_StormClouds_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_StormClouds_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_StormClouds_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ToadFactory_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ToadFactory_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ToadFactory_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_ToadFactory_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioShipyard_00_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioShipyard_00_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioShipyard_00_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioShipyard_00_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioStadium_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioStadium_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioStadium_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WarioStadium_D.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WestCity_A.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WestCity_B.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WestCity_C.Nin_Ounce_NVN2.bntx.zs
+C_ResultStage_WestCity_D.Nin_Ounce_NVN2.bntx.zs
+DemoTitleLogo_00.Nin_Ounce_NVN2.blarc.zs
+GameMenuBtn_01.Nin_Ounce_NVN2.blarc.zs
+GameMenu_00_00.Nin_Ounce_NVN2.bntx.zs
+GameMenu_00_01.Nin_Ounce_NVN2.bntx.zs
+GameMenu_00_02.Nin_Ounce_NVN2.bntx.zs
+GameMenu_00_03.Nin_Ounce_NVN2.bntx.zs
+GameMenu_00_04.Nin_Ounce_NVN2.bntx.zs
+GameMenu_01_00.Nin_Ounce_NVN2.bntx.zs
+GameMenu_01_01.Nin_Ounce_NVN2.bntx.zs
+GameMenu_01_02.Nin_Ounce_NVN2.bntx.zs
+GameMenu_01_03.Nin_Ounce_NVN2.bntx.zs
+GameMenu_01_04.Nin_Ounce_NVN2.bntx.zs
+GameMenu_02_00.Nin_Ounce_NVN2.bntx.zs
+GameMenu_02_01.Nin_Ounce_NVN2.bntx.zs
+GameMenu_03_00.Nin_Ounce_NVN2.bntx.zs
+GameMenu_03_01.Nin_Ounce_NVN2.bntx.zs
+GameMenu_03_02.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_00.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_01.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_02.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_03.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_04.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_05.Nin_Ounce_NVN2.bntx.zs
+GameMenu_04_06.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_00.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_01.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_02.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_03.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_04.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_05.Nin_Ounce_NVN2.bntx.zs
+GameMenu_05_06.Nin_Ounce_NVN2.bntx.zs
+GameMenu_06_00.Nin_Ounce_NVN2.bntx.zs
+ItemSwitchMenu_00.Nin_Ounce_NVN2.blarc.zs
+LocalMenu_00.Nin_Ounce_NVN2.blarc.zs
+L_RaceText.Nin_Ounce_NVN2.blarc.zs
+MenuCourseSelect_00.Nin_Ounce_NVN2.blarc.zs
+MenuCupSelect_00.Nin_Ounce_NVN2.blarc.zs
+MenuGameSelect_01.Nin_Ounce_NVN2.blarc.zs
+MenuManual_00.Nin_Ounce_NVN2.blarc.zs
+MenuPlayModeSelect_00.Nin_Ounce_NVN2.blarc.zs
+MenuSurvivalSelect_00.Nin_Ounce_NVN2.blarc.zs
+MenuTimeAttack_00.Nin_Ounce_NVN2.blarc.zs
+MiniMap_Race_AirshipFortress_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_AirshipFortress_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_BigTree_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Cave_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Central_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Central_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Central_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_ChocoMountain_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_ChocoMountain_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_ChocoMountain_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Cinema_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Cinema_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Cinema_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Cinema_D_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Coaster_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DesertHills_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DesertHills_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DinoBones_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DinoDinoJungle_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DinoDinoJungle_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DKJungleParkway_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DKPass_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DKPass_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_DonkeyKong_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_FirstCircuit_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_FirstCircuit_D_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_FirstCircuit_K_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_IceBuildings_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_IceBuildings_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_KoopaTroopaBeach_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_KoopaTroopaBeach_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_KoopaTroopaBeach_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_LagoonCity_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_LagoonCity_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Lava_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_MooMooFarm_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_MooMooFarm_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_PeachBeach_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_PeachBeach_D_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_RaftingRiver_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_Rainbow_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_SFCMarioCircuit_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_SFCMarioCircuit_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_SFCMarioCircuit_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_SFCMarioCircuit_G_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_ShyGuyBazaar_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_ShyGuyBazaar_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_SnowMountain_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_StormClouds_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_ToadFactory_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WarioShipyard_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WarioStadium_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WarioStadium_G_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WestCity_A_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WestCity_B_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WestCity_C_00.Nin_Ounce_NVN2.bntx.zs
+MiniMap_Race_WestCity_D_00.Nin_Ounce_NVN2.bntx.zs
+MissionTitle_00.Nin_Ounce_NVN2.blarc.zs
+OnlineMenuBtn_00.Nin_Ounce_NVN2.blarc.zs
+OnlineMenu_00.Nin_Ounce_NVN2.blarc.zs
+OnlinePauseMenu_00.Nin_Ounce_NVN2.blarc.zs
+PauseMenu_00.Nin_Ounce_NVN2.blarc.zs
+RaceFinish_00.Nin_Ounce_NVN2.blarc.zs
+RaceInfo_1.Nin_Ounce_NVN2.blarc.zs
+RaceInfo_2.Nin_Ounce_NVN2.blarc.zs
+RaceInfo_4.Nin_Ounce_NVN2.blarc.zs
+RaceTelop.Nin_Ounce_NVN2.blarc.zs
+RaceTextBattleDropout_CNzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUde.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUen.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUes.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUit.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUnl.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUpl.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_EUru.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_JPja.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_KRko.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_THth.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_TWzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_USen.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_USes.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_USfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextBattleDropout_USpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_CNzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUde.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUen.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUes.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUit.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUnl.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUpl.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_EUru.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_JPja.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_KRko.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_THth.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_TWzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_USen.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_USes.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_USfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextDropout_USpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_CNzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUde.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUen.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUes.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUit.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUnl.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUpl.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_EUru.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_JPja.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_KRko.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_THth.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_TWzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_USen.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_USes.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_USfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextNewRecord_USpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_CNzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUde.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUen.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUes.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUit.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUnl.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUpl.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_EUru.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_JPja.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_KRko.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_THth.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_TWzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_USen.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_USes.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_USfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouLose_USpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_CNzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUde.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUen.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUes.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUit.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUnl.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUpl.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUpt.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_EUru.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_JPja.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_KRko.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_THth.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_TWzh.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_USen.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_USes.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_USfr.Nin_Ounce_NVN2.bntx.zs
+RaceTextYouWin_USpt.Nin_Ounce_NVN2.bntx.zs
+RaceText_00.Nin_Ounce_NVN2.blarc.zs
+ResultBand_00.Nin_Ounce_NVN2.blarc.zs
+ResultTimeAttack_00.Nin_Ounce_NVN2.blarc.zs
+Result_01.Nin_Ounce_NVN2.blarc.zs
+TeamResultBase_00.Nin_Ounce_NVN2.blarc.zs
+TeamResultScore_00.Nin_Ounce_NVN2.blarc.zs
+TeamResultText_00.Nin_Ounce_NVN2.blarc.zs
+TeamResultUser_00.Nin_Ounce_NVN2.blarc.zs
+TeamResult_00.Nin_Ounce_NVN2.blarc.zs
+TitleLauncher_00.Nin_Ounce_NVN2.blarc.zs
+TitleLogo_00.Nin_Ounce_NVN2.blarc.zs
+TitleOptionBtn_00.Nin_Ounce_NVN2.blarc.zs
 PS C:\Users\seand>
